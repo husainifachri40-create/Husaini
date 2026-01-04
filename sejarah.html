@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Sejarah Perang Dunia</title>
+    <link rel="stylesheet" href="ucen.css">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: url("image.jpg") no-repeat center center fixed;
+            background-size: cover;
+     }
+        .banner {
+            background: rgba(0, 0, 0, 0.6);
+            color : white;
+            text-align: center;
+            padding: 30px 0;
+        }
+        #waktu {
+            margin-top: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #ffd700;
+        }
+
+        nav ul {
+            list-style: none;
+            background: #444;
+            margin: 0;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .content {
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            margin: 20px;
+            border-radius: 8px;
+       }
+
+
+
+        footer {
+            background: #2c2c2c;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body onload="tampilkanWaktu()">
+
+<header class="banner">
+    <h1>Sejarah Perang Dunia</h1>
+    <p id="waktu"></p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sejarah.html">Sejarah</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+</nav>
+
+<section class="content">
+
+    <div class="card">
+        <img src="images.jpeg" alt="Perang Dunia I">
+    </div>
+
+    <h2>Perang Dunia I (1914–1918)</h2>
+
+    <p>
+        Perang Dunia I adalah perang besar yang melibatkan banyak negara di dunia.
+        Perang ini terjadi pada tahun 1914 sampai 1918 dan sebagian besar terjadi di Eropa.
+    </p>
+
+    <p>
+        Penyebab terjadinya Perang Dunia I antara lain persaingan antarnegara,
+        perlombaan senjata, dan rasa nasionalisme yang berlebihan.
+        Perang ini dipicu oleh terbunuhnya Franz Ferdinand dari Austria-Hongaria
+        pada tahun 1914.
+    </p>
+
+    <p>
+        Dalam perang ini, negara-negara terbagi menjadi dua kelompok.
+        Blok Sentral terdiri dari Jerman dan sekutunya,
+        sedangkan Blok Sekutu terdiri dari Inggris, Prancis, Rusia,
+        dan Amerika Serikat.
+    </p>
+
+    <p>
+        Perang Dunia I berakhir pada tahun 1918 dengan kekalahan Blok Sentral.
+        Setelah perang berakhir, banyak negara mengalami kerugian besar
+        dan perubahan wilayah kekuasaan.
+    </p>
+
+    <div class="card">
+        <img src="download.jpeg" alt="Perang Dunia II">
+    </div>
+
+    <h2>Perang Dunia II (1939–1945)</h2>
+
+    <p>
+        Perang Dunia II adalah perang terbesar dalam sejarah dunia.
+        Perang ini terjadi pada tahun 1939 sampai 1945 dan melibatkan
+        hampir seluruh negara besar di dunia.
+    </p>
+
+    <p>
+        Perang ini terjadi karena ketidakpuasan hasil Perang Dunia I,
+        munculnya pemimpin yang ingin memperluas wilayah negaranya,
+        serta kondisi ekonomi dunia yang buruk.
+    </p>
+
+    <p>
+        Negara-negara yang terlibat dibagi menjadi dua kelompok.
+        Blok Poros terdiri dari Jerman, Italia, dan Jepang,
+        sedangkan Blok Sekutu terdiri dari Inggris, Amerika Serikat,
+        Uni Soviet, dan negara lainnya.
+    </p>
+
+    <p>
+        Perang Dunia II berakhir pada tahun 1945.
+        Perang ini menyebabkan banyak korban jiwa dan kerusakan besar.
+        Setelah perang, dibentuk Perserikatan Bangsa-Bangsa (PBB)
+        untuk menjaga perdamaian dunia.
+    </p>
+
+</section>
+
+
+<footer>
+    <p> FACHRI HUSAINI | NIM: 251011701138 | Kelas: 01SIFP014</p>
+</footer>
+
+<script>
+    function tampilkanWaktu() {
+
+        
+        const sekarang = new Date();
+
+      
+        const tanggalLengkap = sekarang.toLocaleDateString("id-ID", {
+            weekday: "long",
+            day: "numeric",
+            month: "long",
+            year: "numeric"
+        });
+
+        
+        let jam = sekarang.getHours();
+        let menit = sekarang.getMinutes();
+        let detik = sekarang.getSeconds();
+
+      
+        jam = jam < 10 ? "0" + jam : jam;
+        menit = menit < 10 ? "0" + menit : menit;
+        detik = detik < 10 ? "0" + detik : detik;
+
+        
+        document.getElementById("waktu").innerHTML =
+            tanggalLengkap + " | " + jam + ":" + menit + ":" + detik;
+    }
+
+    
+    setInterval(tampilkanWaktu, 1000);
+</script>
+
+</body>
+</html>

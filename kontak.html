@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontak</title>
+    <link rel="stylesheet" href="ucen.css">
+   
+     <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: url("image.jpg") no-repeat center center fixed;
+            background-size: cover;
+        }
+        .banner {
+            background: rgba(0, 0, 0, 0.6);
+            color : white;
+            text-align: center;
+            padding: 30px 0;
+        }
+        #waktu {
+            margin-top: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #ffd700;
+        }
+
+        nav ul {
+            list-style: none;
+            background: #444;
+            margin: 0;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .content {
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            margin: 20px;
+            border-radius: 8px;
+       }
+
+
+
+        footer {
+            background: #2c2c2c;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body onload="tampilkanWaktu()">
+
+<header class="banner">
+    <h1>Form Kontak</h1>
+    <p id="waktu"></p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sejarah.html">Sejarah</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+</nav>
+
+<section class="content">
+    <form>
+        <label>Nama:</label>
+        <input type="text" required>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <label>Pesan:</label>
+        <textarea rows="4"></textarea>
+
+        <button type="submit">Kirim</button>
+    </form>
+</section>
+
+<footer>
+    <p> FACHRI HUSAINI | NIM: 251011701138 | Kelas: 01SIFP014</p>
+</footer>
+
+<script>
+    function tampilkanWaktu() {
+
+        
+        const sekarang = new Date();
+
+      
+        const tanggalLengkap = sekarang.toLocaleDateString("id-ID", {
+            weekday: "long",
+            day: "numeric",
+            month: "long",
+            year: "numeric"
+        });
+
+        
+        let jam = sekarang.getHours();
+        let menit = sekarang.getMinutes();
+        let detik = sekarang.getSeconds();
+
+      
+        jam = jam < 10 ? "0" + jam : jam;
+        menit = menit < 10 ? "0" + menit : menit;
+        detik = detik < 10 ? "0" + detik : detik;
+
+        
+        document.getElementById("waktu").innerHTML =
+            tanggalLengkap + " | " + jam + ":" + menit + ":" + detik;
+    }
+
+    
+    setInterval(tampilkanWaktu, 1000);
+</script>
+</body>
+</html>

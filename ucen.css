@@ -1,0 +1,53 @@
+body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: url("image.jpg") no-repeat center center fixed;
+            background-size: cover;
+     }
+        .banner {
+            background: rgba(0, 0, 0, 0.6);
+            color : white;
+            text-align: center;
+            padding: 30px 0;
+        }
+        #waktu {
+            margin-top: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #ffd700;
+        }
+
+        nav ul {
+            list-style: none;
+            background: #444;
+            margin: 0;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .content {
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            margin: 20px;
+            border-radius: 8px;
+       }
+
+
+
+        footer {
+            background: #2c2c2c;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
